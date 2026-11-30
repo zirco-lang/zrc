@@ -5,24 +5,25 @@ call this the "Zirco toolchain".
 
 The toolchain has host support for the following targets:
 
-**Tier 1 targets** (tested):
+**Tier 1 targets** (tested; prebuilt host binaries available):
 
-- `x86_64-unknown-linux-gnu` (Linux on x86_64, prebuilt binaries available)
+- `x86_64-unknown-linux-gnu`
 
-**Tier 2 targets** (built, but not tested in CI):
+**Tier 2 targets** (built, but not tested in CI; prebuilt host binaries available):
 
-- `aarch64-unknown-linux-gnu` (Linux on ARM64, prebuilt binaries available)
-- `aarch64-apple-darwin` (macOS on Apple Silicon, prebuilt binaries available)
+- `aarch64-unknown-linux-gnu`
+- `aarch64-apple-darwin`
+- Nix `x86_64-linux`
+- Nix `aarch64-darwin`
 - Nix `aarch64-linux`
 
-**Tier 3 targets** (not tested in CI, but theoretically there):
+**Tier 3 targets** (untested, host tools available):
 
 - `x86_64-apple-darwin` (macOS on Intel)
-- Nix `aarch64-darwin`
-- Nix `x86_64-linux`
 
-Other platforms may be supported via cross-compilation or by building Zirco with a custom LLVM
-toolchain, but this is not currently documented.
+**Tier 4 targets** (no host tools, cross only):
+
+- All other LLVM targets
 
 Zirco does not support Windows, but the compiler runs normally on Windows via WSL. This guide also
 assumes your system has a C toolchain installed (for linking).
