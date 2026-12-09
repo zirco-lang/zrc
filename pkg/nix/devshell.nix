@@ -7,7 +7,7 @@
 {
   default = pkgs.mkShell {
     buildInputs = with pkgs; [
-      rust
+      rust.complete
       cargo-insta
       llvm.llvm
       llvm.libllvm
