@@ -8,8 +8,8 @@
 }:
 let
   naersk' = naersk.lib.${system}.override {
-    cargo = rust;
-    rustc = rust;
+    cargo = rust.minimal;
+    rustc = rust.minimal;
   };
 in
 naersk'.buildPackage {
