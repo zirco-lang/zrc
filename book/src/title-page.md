@@ -1,5 +1,8 @@
 # The Zirco Programming Language
 
+> [!WARNING]
+> Zirco is archived and no longer maintained as of 2026-12-30. See [release notes](https://github.com/zirco-lang/zrc/releases/tag/v1.0.0) and [announcement](https://logandevine.com/posts/zirco-1-0-saying-goodbye/).
+
 by Logan Devine, with contributions from the Zirco community
 
 _The Zirco Programming Language_ is an introduction and reference for the programming language

@@ -1,5 +1,8 @@
 # Stability
 
+> [!WARNING]
+> Zirco is archived and no longer maintained as of 2026-12-30. See [release notes](https://github.com/zirco-lang/zrc/releases/tag/v1.0.0) and [announcement](https://logandevine.com/posts/zirco-1-0-saying-goodbye/).
+
 Zirco is a highly experimental language that is under active development. The language and its
 semantics are not stable, and they may change without warning. This includes the language's
 syntax, semantics, compiler API, and standard library. **Zirco is not intended for production use.**

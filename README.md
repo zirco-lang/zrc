@@ -1,3 +1,6 @@
+> [!WARNING]
+> Zirco is archived and no longer maintained as of 2026-12-30. See [release notes](https://github.com/zirco-lang/zrc/releases/tag/v1.0.0) and [announcement](https://logandevine.com/posts/zirco-1-0-saying-goodbye/).
+
 ![Build Status](https://img.shields.io/github/actions/workflow/status/zirco-lang/zrc/build.yml?style=flat-square) ![Coverage](https://img.shields.io/codecov/c/github/zirco-lang/zrc?style=flat-square) ![Test Status](https://img.shields.io/github/actions/workflow/status/zirco-lang/zrc/test.yml?label=tests&style=flat-square) ![Repo Size](https://img.shields.io/github/repo-size/zirco-lang/zrc?style=flat-square) ![open issues](https://img.shields.io/github/issues-raw/zirco-lang/zrc?style=flat-square) ![open PRs](https://img.shields.io/github/issues-pr-raw/zirco-lang/zrc?style=flat-square) ![license](https://img.shields.io/github/license/zirco-lang/zrc?style=flat-square) [![All Contributors](https://img.shields.io/github/all-contributors/zirco-lang/zrc?color=ee8449&style=flat-square)](#contributors)
 
 <div align="center">
