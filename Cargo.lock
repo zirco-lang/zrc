@@ -533,7 +533,7 @@ dependencies = [
 
 [[package]]
 name = "libzrc"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "cbindgen",
  "zrc",
@@ -1241,7 +1241,7 @@ checksum = "cfe53a6657fd280eaa890a3bc59152892ffa3e30101319d168b781ed6529b049"
 
 [[package]]
 name = "zircop"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "clap",
  "indoc",
@@ -1265,7 +1265,7 @@ checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
 
 [[package]]
 name = "zrc"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "tracing",
  "zrc_codegen",
@@ -1280,11 +1280,11 @@ dependencies = [
 
 [[package]]
 name = "zrc_buildinfo"
-version = "0.2.0"
+version = "1.0.0"
 
 [[package]]
 name = "zrc_cli"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "clap",
  "mimalloc",
@@ -1296,7 +1296,7 @@ dependencies = [
 
 [[package]]
 name = "zrc_codegen"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "indoc",
  "inkwell",
@@ -1309,7 +1309,7 @@ dependencies = [
 
 [[package]]
 name = "zrc_diagnostics"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "ariadne",
  "serde_json",
@@ -1319,7 +1319,7 @@ dependencies = [
 
 [[package]]
 name = "zrc_jit"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "inkwell",
  "tracing",
@@ -1330,7 +1330,7 @@ dependencies = [
 
 [[package]]
 name = "zrc_parser"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "derive_more",
  "indoc",
@@ -1344,7 +1344,7 @@ dependencies = [
 
 [[package]]
 name = "zrc_preprocessor"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "tracing",
  "zrc_diagnostics",
@@ -1353,7 +1353,7 @@ dependencies = [
 
 [[package]]
 name = "zrc_typeck"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "derive_more",
  "tracing",
@@ -1364,14 +1364,14 @@ dependencies = [
 
 [[package]]
 name = "zrc_utils"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "tracing",
 ]
 
 [[package]]
 name = "zrc_visitor"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "zrc_parser",
  "zrc_typeck",
@@ -1380,7 +1380,7 @@ dependencies = [
 
 [[package]]
 name = "zrepl"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "ansi_color_constants",
  "clap",
@@ -1397,7 +1397,7 @@ dependencies = [
 
 [[package]]
 name = "zrx"
-version = "0.2.0"
+version = "1.0.0"
 dependencies = [
  "clap",
  "tracing",
